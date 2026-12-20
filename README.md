@@ -16,3 +16,18 @@ Let ChatGpt check and fix your code:
 ![2](https://github.com/markusbegerow/ChatGPT.PromptEngineering/assets/44146279/c6a46c22-57ab-4a60-a496-584712141053)
 
 Create a file directly from ChatpGPT
+
+## License
+
+This project is licensed under the MIT License.
+
+See the [LICENSE](LICENSE) file for details.
+
+Third-party components remain subject to their
+respective licenses.
+
+## Author
+
+[Markus Begerow](https://www.markus-begerow.de/)
+
+Strategic Advisor for Data, AI and Blockchain
